@@ -17,16 +17,46 @@ h2{font-size:1.65rem}.lens b{color:#315a45}.muted{color:#66706a}
 .links{border-top:1px solid #d8ddd9;padding:28px 0 48px}.links a{color:#315a45}
 .note{margin-top:24px;font-size:.85rem;color:#66706a;border:1px dashed #b7c0b9;padding:14px;border-radius:10px}
 @media(max-width:800px){.grid3,.grid2{grid-template-columns:1fr}h1{font-size:2rem}}
+
+.hero-top{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);align-items:center;gap:24px;margin:22px 0 26px}
+.lab-banner{position:relative;aspect-ratio:2/1;overflow:hidden;border-radius:14px;background:radial-gradient(ellipse at 50% 0%,#dceff2 0%,transparent 62%),radial-gradient(ellipse at 0% 100%,#e9dff2 0%,transparent 70%),radial-gradient(ellipse at 100% 100%,#f9d9b8 0%,transparent 70%),#fff;display:flex;align-items:center;justify-content:center}
+.lab-banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.banner-fallback{color:#174e60;font-family:Georgia,"Times New Roman",serif;text-align:center;line-height:1.12;font-size:clamp(1.3rem,4vw,3rem);font-weight:700;padding:12px}
+.banner-fallback small{display:block;font-size:.51em;margin-top:.7em}
+.profile{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
+.profile-name{font-size:1.3rem;font-weight:700;line-height:1.5}
+.profile-affiliation{font-size:.88rem;color:#526158;line-height:1.7}
+.profile a{color:#315a45;text-underline-offset:3px;font-size:.9rem}
+.profile-icon{width:80px;height:80px;border-radius:50%;background:#e0e9e3;color:#6d8879}
+.hero-copy{max-width:1000px}
+.hero-copy p{margin:1em 0}
+.hero-copy .principle{font-size:1.14rem;color:#315a45;font-weight:700}
+@media(max-width:720px){header{padding:28px 0}.hero-top{grid-template-columns:1fr;gap:18px}.profile{gap:3px}.banner-fallback{font-size:clamp(1.2rem,6vw,2.6rem)}.hero-copy .principle{font-size:1.04rem}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
 <div class="muted">理工学部 ＞ ロボット創造工学科 ＞ 研究室紹介</div>
 <h1>バイオメカトロニクス研究室</h1>
-<div class="en">Bio-Mechatronics Laboratory</div>
-<p class="lead">生物・ロボット・数理という異なる視点から、<br>生き物の動きや機能に潜む原理を探ります。</p>
-<p>生物をそのまま模倣するのではなく、構造・運動・感覚・制御の仕組みを観察し、
-数理モデルやシミュレーションで整理し、ロボットやセンサとして再構成することを目指しています。</p>
+<div class="hero-top">
+<div class="lab-banner">
+<div class="banner-fallback" aria-hidden="true">Bio-Mechatronics<br>Laboratory<small>Takayuki Mizuno</small></div>
+<img src="./lab-banner.webp" alt="Bio-Mechatronics Laboratory — Takayuki Mizuno" width="1440" height="720" onerror="this.hidden=true;this.style.display='none'">
+</div>
+<div class="profile">
+<svg class="profile-icon" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="29" r="13" fill="currentColor" opacity=".7"/><path d="M16 67c0-15 10-24 24-24s24 9 24 24" fill="currentColor" opacity=".7"/></svg>
+<div class="profile-name">水野 貴之</div>
+<div class="en">Takayuki Mizuno</div>
+<div class="profile-affiliation">徳島文理大学 理工学部<br>ロボット創造工学科<br>准教授</div>
+<a href="../">どんな人？</a>
+<a href="../kyoso/">共創のPAGE</a>
+</div>
+</div>
+<div class="hero-copy">
+<p>生物を基準として、構造・運動・感覚・制御の仕組みを観察し、数理モデルやシミュレーションで整理し、ロボットやセンサとして再構成する。これがバイオメカトロニクスの基本です。</p>
+<p>本研究室では、生物が持つ機能そのものに囚われず、構造・材料・動きの特徴を抽出し、さらに発展させ、既存の枠組みやバイアスに囚われない組み合わせから、新しいシステムを生み出す研究を行っています。</p>
+<p class="principle">私たちは、生物の機能を完成品ではなく、さらなる発展の可能性を持つ、素晴らしいモジュールとして捉えています。</p>
+</div>
 </div></header>
 
 <main>
